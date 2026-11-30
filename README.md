@@ -479,7 +479,7 @@ cd /var/lib/
 chown -R mysql.mysql mysql
 systemctl start mariadb
 systemctl status mariadb.service
-mysql -u root -e "create user 'slurm'@'localhost' identified by 'Amber_2024'; grant all on slurm_acct_db.* TO 'slurm'@'localhost'; create database slurm_acct_db;"
+mysql -u root -e "create user 'slurm'@'localhost' identified by 'CHANGE_ME'; grant all on slurm_acct_db.* TO 'slurm'@'localhost'; create database slurm_acct_db;"
 systemctl stop slurmctld.service
 cd /etc/slurm/
 cp slurm.conf slurm.conf.orig
