@@ -527,10 +527,6 @@ sudo scontrol update nodename=gag state=resume reason=cg
 
 ## Acknowledgements
 
-This workshop is supported by an Institutional Development Award (IDeA) from
-the National Institute of General Medical Sciences of the US National
-Institutes of Health under award number **P20GM130460**.
-
 ---
 
 ## Author
